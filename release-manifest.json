@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0.100",
+  "tag": "v1.0.0.100",
+  "prerelease": false,
+  "assetPath": "Releases/v1.0.0.100/AppManager_v1.0.0.100.zip",
+  "assetSize": 68869649,
+  "assetSha256": "afdd5892f38b57546890a8fb9d2257e1e49bae859c5723712968996fa131bd9c",
+  "checksumPath": "Releases/v1.0.0.100/AppManager_v1.0.0.100.zip.sha256"
+}
