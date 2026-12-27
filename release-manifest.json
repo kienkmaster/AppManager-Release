@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0.100",
-  "tag": "v1.0.0.100",
+  "version": "1.0.0.101",
+  "tag": "v1.0.0.101",
   "prerelease": false,
-  "assetPath": "Releases/v1.0.0.100/AppManager_v1.0.0.100.zip",
-  "assetSize": 68869649,
-  "assetSha256": "afdd5892f38b57546890a8fb9d2257e1e49bae859c5723712968996fa131bd9c",
-  "checksumPath": "Releases/v1.0.0.100/AppManager_v1.0.0.100.zip.sha256"
+  "assetPath": "Releases/v1.0.0.101/AppManager_v1.0.0.101.zip",
+  "assetSize": 68871856,
+  "assetSha256": "f7383d14f4e8c9dc24181decc5e4366649f59bc7b873b3380593c0d47f0bc1ca",
+  "checksumPath": "Releases/v1.0.0.101/AppManager_v1.0.0.101.zip.sha256"
 }

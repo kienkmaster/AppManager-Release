@@ -45,7 +45,9 @@ Số dưới đây ứng với số trong ảnh đầu trang.
 4. **Nhóm** giữ các icon liên quan ở cạnh nhau. Nhấp phải vào nhóm để đổi màu tiêu đề.
 5. Kéo file, thư mục hoặc shortcut từ File Explorer rồi thả vào đây để thêm icon.
 6. Thu nhỏ panel.
-7. Ở panel chính, nút này **thoát toàn bộ ứng dụng**. Ở panel phụ, nút này xóa panel đó, sau khi hỏi lại bạn.
+7. Tắt panel này. Icon và cài đặt của panel vẫn còn, xem [cách mở lại](#panel-biến-mất-mở-lại-ở-đâu).
+
+Tắt hết panel thì AppManager vẫn chạy ở khay hệ thống, phím tắt và popup vẫn dùng được. Muốn thoát hẳn, nhấp phải vào biểu tượng ở khay rồi chọn **Thoát**, hoặc nhấp phải vào panel rồi chọn **Thoát app**.
 
 Để tạo nhóm, giữ `Ctrl` và bấm chọn vài icon, nhấp phải rồi chọn **Tạo nhóm**. Kéo icon để đổi chỗ hoặc chuyển sang panel khác. Giữ `Ctrl` khi kéo sang panel khác thì icon được sao chép, bản gốc vẫn ở chỗ cũ.
 
@@ -132,7 +134,9 @@ Chọn **Cấu hình popup chức năng** (số 2 trong ảnh). Cửa sổ này 
 2. Điền thông tin ở khung **(6)**. Với **Open**, bấm **Chọn tệp...** hoặc **Chọn thư mục...**. **Title** là tên hiện cạnh ô.
 3. Bấm **Lưu** **(8)**. Chưa bấm **Lưu** thì thay đổi chưa có tác dụng.
 
-Có cách nhanh hơn cho **Open**: kéo thẳng một file từ File Explorer thả vào ô.
+Có cách nhanh hơn cho **Open**: kéo thẳng một file hoặc thư mục từ File Explorer, hay một ứng dụng từ menu Start, thả vào ô rồi bấm **Lưu**.
+
+Muốn đổi chỗ, kéo chức năng từ ô này sang ô khác. Nếu ô kia đã có chức năng, ứng dụng hỏi trước khi thay. Đồng ý thì chức năng cũ của ô đó bị thay, không chuyển về ô ban đầu. Bấm **Lưu** để giữ thay đổi, hoặc **Hủy** để bỏ.
 
 Các phần còn lại trong cửa sổ:
 
@@ -161,7 +165,9 @@ Phím ở dòng **Ẩn/hiện Toàn bộ panel** giúp dọn màn hình bằng m
 
 ### Panel biến mất, mở lại ở đâu?
 
-Bấm chuột trái vào biểu tượng AppManager ở khay hệ thống. Mở lại `AppManager.exe` cũng làm mọi panel hiện ra.
+Nhấp phải vào biểu tượng AppManager ở khay hệ thống, chọn **Hiển thị toàn bộ panel**. Mở lại `AppManager.exe` cũng làm mọi panel hiện ra.
+
+Bấm chuột trái vào biểu tượng thì ẩn hoặc hiện tất cả: còn panel nào đang hiện thì mọi panel bị ẩn, đã ẩn hết thì mọi panel hiện lại.
 
 ### Panel nằm ở màn hình khác, làm sao kéo về?
 
