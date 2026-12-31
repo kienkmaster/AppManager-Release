@@ -105,7 +105,7 @@ Nhấn **chuột giữa** ở bất kỳ đâu, vòng 12 ô hiện ra tại con 
 | 1, 2 | **Open** | Mở ứng dụng, file hoặc thư mục |
 | 3 | **Website** | Mở một trang web |
 | 4 | **Text** | Gõ hoặc dán sẵn một đoạn chữ, ví dụ chữ ký email |
-| 5 | **Hotkey** | Bấm hộ bạn một tổ hợp phím hoặc nút chuột, ví dụ `Win + Shift + S` để chụp màn hình |
+| 5 | **Hotkey** | Bấm hộ bạn một tổ hợp phím hoặc nút chuột, ví dụ `Win + Shift + S` để chụp màn hình. Chuột còn [tự tìm được một nút trên màn hình](#cho-chuột-tự-tìm-và-bấm-một-nút) để bấm |
 | 6 | **Multimedia** | Phát, tạm dừng, chuyển bài, chỉnh âm lượng |
 | 7 | **Folder** | Gom tối đa 12 việc vào một ô. Rê chuột lên để mở ra |
 | 8 | **Switch Profile** | Đổi sang một vòng 12 ô khác |
@@ -163,6 +163,27 @@ Mỗi lần bạn bấm ô này trên popup, Windows hỏi có cho phép không.
 
 Windows không cho popup gõ chữ, gửi phím hay đóng ứng dụng đang chạy bằng quyền admin.
 
+### Cho chuột tự tìm và bấm một nút
+
+Bình thường, ô **Hotkey** dùng chuột sẽ bấm ngay tại con trỏ. Bạn có thể cho nó tự tìm một nút trên màn hình rồi bấm, hoặc bấm vào giữa một vùng cố định.
+
+> **Đừng khoanh vào mật khẩu hay thông tin riêng.** Phần bạn khoanh được lưu thành ảnh cạnh ứng dụng.
+
+<img src="docs/images/9-hotkey-chuot.png" width="420" alt="Khung cài đặt của ô Hotkey với sáu vị trí được đánh số">
+
+1. Chọn ô **Hotkey**, bấm **Ghi tổ hợp** rồi ghi một thao tác chuột, ví dụ chuột trái. Phần **Vị trí thao tác** hiện ra bên dưới.
+2. Bấm hình con mắt để chọn nút cần tìm. Màn hình tối đi, bạn kéo chuột quanh nút đó.
+3. Bấm hình khung nét đứt để chọn vùng. Đã chọn nút thì ứng dụng chỉ tìm nút trong vùng này. Chưa chọn nút thì chuột bấm vào giữa vùng.
+4. **Độ trễ** là thời gian chờ trước khi tìm hoặc bấm, 1000 ms là 1 giây. Tăng lên khi nút cần tìm hiện ra chậm.
+5. **Độ khớp** là mức giống tối thiểu so với ảnh bạn đã khoanh. Chọn 90% trở lên nếu ứng dụng bấm cả lúc nút đang mờ.
+6. **Xem trước** khoanh nút tìm được và đánh dấu điểm sẽ bấm, nhưng không bấm thật.
+
+Nhấn `Esc` để hủy khi đang chọn hoặc xem trước. Xong thì bấm **Lưu**.
+
+Không tìm thấy nút thì ứng dụng báo cho bạn và không bấm. Nếu ứng dụng cần bấm đổi màu giao diện, cỡ chữ hoặc mức phóng, hãy khoanh lại nút.
+
+Trong **Multi Action**, nếu cú bấm mở một cửa sổ khác, hãy thêm bước **Delay** trước **Text**. Thiếu bước này, chữ có thể vào nhầm cửa sổ.
+
 ## Đặt phím tắt
 
 Nhấp phải vào panel hoặc biểu tượng ở khay, chọn **Hotkeys**. Bên trái là phím cho panel, bên phải là phím cho popup.
@@ -218,6 +239,7 @@ Nhấp phải vào panel, chọn **Hướng dẫn sử dụng**.
 ## Dữ liệu của bạn
 
 - Icon, cài đặt và ảnh bạn thêm nằm trên máy, trong thư mục chứa `AppManager.exe`. Muốn sao lưu, thoát ứng dụng rồi chép cả thư mục.
+- AppManager chỉ chụp màn hình khi bạn chọn nút hoặc vùng cho ô **Hotkey**, xem trước, hoặc chạy ô có chọn nút. Ứng dụng chỉ lưu phần bạn khoanh làm nút cần tìm, trên máy của bạn.
 - AppManager không gửi dữ liệu của bạn cho tác giả.
 - Ứng dụng chỉ tự kết nối Internet để lấy icon cho ô **Website**. Khi đó nó mở trang chủ của địa chỉ bạn nhập, ví dụ `https://example.com/`.
 - Khi chạy, .NET giải nén các file cần thiết vào `%TEMP%\.net\AppManager`.
