@@ -45,7 +45,7 @@ Số dưới đây ứng với số trong ảnh đầu trang.
 4. **Nhóm** giữ các icon liên quan ở cạnh nhau. Nhấp phải vào nhóm để đổi màu tiêu đề.
 5. Kéo file, thư mục hoặc shortcut từ File Explorer rồi thả vào đây để thêm icon.
 6. Thu nhỏ panel.
-7. Tắt panel này. Icon và cài đặt của panel vẫn còn, xem [cách mở lại](#panel-biến-mất-mở-lại-ở-đâu).
+7. Tắt panel này. Icon và cài đặt của panel vẫn còn. Lần sau mở AppManager, panel đã tắt vẫn tắt, xem [cách mở lại](#panel-biến-mất-mở-lại-ở-đâu).
 
 Tắt hết panel thì AppManager vẫn chạy ở khay hệ thống, phím tắt và popup vẫn dùng được. Muốn thoát hẳn, nhấp phải vào biểu tượng ở khay rồi chọn **Thoát**, hoặc nhấp phải vào panel rồi chọn **Thoát app**.
 
@@ -116,6 +116,10 @@ Nhấn **chuột giữa** ở bất kỳ đâu, vòng 12 ô hiện ra tại con 
 
 Popup cũng phóng to và làm mờ được: giữ `Ctrl` hoặc `Shift` rồi cuộn chuột trên vòng.
 
+Nếu bạn có nhiều vòng, cuộn chuột trên popup mà không giữ phím nào để chuyển sang vòng khác. Lần mở sau vẫn hiện vòng mặc định.
+
+Muốn đổi chỗ hai ô, kéo ô này thả lên ô kia ngay trên popup. Giữ `Ctrl` lúc thả thì ô được sao chép, ứng dụng hỏi trước nếu ô kia đã có chức năng. Thay đổi trên popup được lưu ngay.
+
 > **Đừng dùng Text để lưu mật khẩu.** Nội dung được lưu ở dạng chữ đọc được.
 
 ## Tự chọn việc cho từng ô
@@ -136,7 +140,7 @@ Chọn **Cấu hình popup chức năng** (số 2 trong ảnh). Cửa sổ này 
 
 Có cách nhanh hơn cho **Open**: kéo thẳng một file hoặc thư mục từ File Explorer, hay một ứng dụng từ menu Start, thả vào ô rồi bấm **Lưu**.
 
-Muốn đổi chỗ, kéo chức năng từ ô này sang ô khác. Nếu ô kia đã có chức năng, ứng dụng hỏi trước khi thay. Đồng ý thì chức năng cũ của ô đó bị thay, không chuyển về ô ban đầu. Bấm **Lưu** để giữ thay đổi, hoặc **Hủy** để bỏ.
+Muốn đổi chỗ, kéo chức năng từ ô này sang ô khác. Nếu ô kia đã có chức năng, hai ô đổi chỗ cho nhau. Giữ `Ctrl` lúc thả để sao chép, khi đó ứng dụng hỏi trước nếu phải thay chức năng cũ. Bấm **Lưu** để giữ thay đổi, hoặc **Hủy** để bỏ.
 
 Các phần còn lại trong cửa sổ:
 
@@ -146,6 +150,18 @@ Các phần còn lại trong cửa sổ:
 | 2 | Thêm, đổi tên, nhân bản, xóa vòng và tải lại. Có tối đa 12 vòng |
 | 5 | Đổi hình của ô |
 | 7 | Chọn hiệu ứng khi popup hiện ra, và màu sáng hoặc tối cho cả ứng dụng. Hai mục này được lưu ngay |
+
+### Mở ứng dụng bằng quyền admin
+
+Dùng cho ứng dụng cần quyền quản trị của Windows.
+
+1. Chọn ô **Open** của ứng dụng đó.
+2. Ở khung **(6)**, đánh dấu **Mở bằng quyền admin**. Trên vòng, ô có thêm dòng **Admin** dưới tên. Với thư mục và tài liệu, mục này bị mờ như trong ảnh.
+3. Bấm **Lưu**.
+
+Mỗi lần bạn bấm ô này trên popup, Windows hỏi có cho phép không. Bấm **Yes** để mở ứng dụng, bấm **No** thì ứng dụng không mở.
+
+Windows không cho popup gõ chữ, gửi phím hay đóng ứng dụng đang chạy bằng quyền admin.
 
 ## Đặt phím tắt
 
@@ -165,7 +181,9 @@ Phím ở dòng **Ẩn/hiện Toàn bộ panel** giúp dọn màn hình bằng m
 
 ### Panel biến mất, mở lại ở đâu?
 
-Nhấp phải vào biểu tượng AppManager ở khay hệ thống, chọn **Hiển thị toàn bộ panel**. Mở lại `AppManager.exe` cũng làm mọi panel hiện ra.
+Nhấp phải vào biểu tượng AppManager ở khay hệ thống, chọn **Hiển thị toàn bộ panel**. Khi AppManager đang chạy, mở `AppManager.exe` lần nữa cũng làm mọi panel hiện ra.
+
+Nếu bạn thoát AppManager rồi mở lại, những panel đã tắt bằng nút **X** vẫn tắt.
 
 Bấm chuột trái vào biểu tượng thì ẩn hoặc hiện tất cả: còn panel nào đang hiện thì mọi panel bị ẩn, đã ẩn hết thì mọi panel hiện lại.
 
@@ -180,6 +198,8 @@ Không, nếu bạn giữ nguyên thư mục cũ. Thoát AppManager bằng **Tho
 ### Popup không gõ chữ hay gửi phím vào một ứng dụng
 
 Windows chặn thao tác này khi ứng dụng kia chạy bằng quyền quản trị. Hãy mở ứng dụng đó theo cách bình thường.
+
+Trong **Multi Action**, **Text** hoặc **Hotkey** đặt ngay sau bước mở Remote Desktop cũng không chạy được.
 
 ### Làm sao biết file tải về còn nguyên vẹn?
 
