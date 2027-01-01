@@ -118,6 +118,8 @@ Popup cũng phóng to và làm mờ được: giữ `Ctrl` hoặc `Shift` rồi 
 
 Nếu bạn có nhiều vòng, cuộn chuột trên popup mà không giữ phím nào để chuyển sang vòng khác. Lần mở sau vẫn hiện vòng mặc định.
 
+Nhấp phải vào popup để mở nhanh cửa sổ **Cấu hình popup chức năng** hoặc **Hotkeys**. Menu này cũng đổi được màu sáng hoặc tối, hiệu ứng, và sao chép, dán ô.
+
 Muốn đổi chỗ hai ô, kéo ô này thả lên ô kia ngay trên popup. Giữ `Ctrl` lúc thả thì ô được sao chép, ứng dụng hỏi trước nếu ô kia đã có chức năng. Thay đổi trên popup được lưu ngay.
 
 > **Đừng dùng Text để lưu mật khẩu.** Nội dung được lưu ở dạng chữ đọc được.
@@ -186,7 +188,7 @@ Trong **Multi Action**, nếu cú bấm mở một cửa sổ khác, hãy thêm 
 
 ## Đặt phím tắt
 
-Nhấp phải vào panel hoặc biểu tượng ở khay, chọn **Hotkeys**. Bên trái là phím cho panel, bên phải là phím cho popup.
+Nhấp phải vào panel, popup hoặc biểu tượng ở khay, chọn **Hotkeys**. Bên trái là phím cho panel, bên phải là phím cho popup.
 
 ![Cửa sổ Setting hotkey với năm vị trí được đánh số](docs/images/8-hotkeys.png)
 
@@ -225,6 +227,10 @@ Bấm chuột trái vào biểu tượng thì ẩn hoặc hiện tất cả: cò
 ### Panel nằm ở màn hình khác, làm sao kéo về?
 
 Nhấp phải vào biểu tượng ở khay, chọn **Chuyển toàn panel đến màn hình chính**.
+
+### Tôi đang dùng phiên bản nào?
+
+Nhấp phải vào biểu tượng ở khay hoặc vào panel. Dòng **Quản lý app** ghi số phiên bản.
 
 ### Lên bản mới có mất dữ liệu không?
 
