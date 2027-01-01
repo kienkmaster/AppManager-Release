@@ -192,11 +192,25 @@ Nhấp phải vào panel hoặc biểu tượng ở khay, chọn **Hotkeys**. B�
 
 1. Dấu **+** tạo đúng panel mang số đó.
 2. Đặt phím mở popup: bấm vào ô, chọn `Ctrl`, `Shift` hoặc `Alt`, rồi nhấn một phím, ví dụ `Ctrl + Shift + Space`.
-3. Chọn nút chuột mở popup. Chọn **Không dùng** nếu bạn muốn giữ chuột giữa cho việc khác.
+3. Chọn nút chuột mở popup. Chọn **Không dùng** nếu bạn muốn giữ chuột giữa cho việc khác, hoặc [dùng combo chuột](#mở-popup-bằng-combo-chuột).
 4. Bấm hình con mắt để xem thử. Khi xem thử, các ô không chạy.
 5. Bấm **Save popups** để lưu phần bên phải. Phần bên trái có nút **Save panels** riêng.
 
 Phím ở dòng **Ẩn/hiện Toàn bộ panel** giúp dọn màn hình bằng một lần bấm. Bấm lại thì các panel hiện ra.
+
+### Mở popup bằng combo chuột
+
+Combo là đè một nút chuột rồi làm thêm một thao tác trong lúc vẫn đè, ví dụ đè chuột phải rồi click chuột trái. Nếu combo không dùng tới chuột giữa, chuột giữa trở lại việc thường ngày.
+
+<img src="docs/images/10-combo-chuot.png" width="480" alt="Phần Hotkey Feature Popup khi đã ghi combo đè chuột phải sau đó click chuột trái, có ba vị trí được đánh số">
+
+1. Trong cửa sổ **Hotkeys**, đưa con trỏ vào vùng có hình chuột. Đè một nút, rồi click nút khác hoặc cuộn.
+2. Xem lại thao tác vừa ghi ở ô phía trên hình. Dòng **Chuột** tự chuyển sang **Tùy chỉnh**.
+3. Bấm **Save popups**. Từ lúc này, làm combo thì popup hiện ra tại con trỏ.
+
+Nút đè có thể là chuột phải, chuột giữa hoặc hai nút hông. Bấm một mình thì nút đó vẫn có tác dụng như thường, nhưng ứng dụng khác chỉ nhận được lần nhấn khi bạn nhả nút hoặc rê chuột. Nếu trò chơi hay phần mềm của bạn cần giữ yên nút đó, hãy chọn nút đè khác.
+
+Muốn bỏ combo, chọn một mục khác ở dòng **Chuột** rồi bấm **Save popups**.
 
 ## Câu hỏi thường gặp
 
