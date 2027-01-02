@@ -109,7 +109,7 @@ Nhấn **chuột giữa** ở bất kỳ đâu, vòng 12 ô hiện ra tại con 
 | 6 | **Multimedia** | Phát, tạm dừng, chuyển bài, chỉnh âm lượng |
 | 7 | **Folder** | Gom tối đa 12 việc vào một ô. Rê chuột lên để mở ra |
 | 8 | **Switch Profile** | Đổi sang một vòng 12 ô khác |
-| 9 | **Multi Action** | Làm nhiều việc nối tiếp nhau chỉ với một lần bấm |
+| 9 | **Multi Action** | Làm [nhiều việc nối tiếp nhau](#chạy-nhiều-việc-với-multi-action) chỉ với một lần bấm |
 | 10 | **Multi Action Switch** | Giữ hai chuỗi việc và chạy luân phiên, mỗi lần bấm một chuỗi |
 | 11 | **Close** | Đóng một ứng dụng đang chạy |
 | 12 | Ô trống | Bấm dấu **+** để chọn việc cho ô |
@@ -197,21 +197,36 @@ Bình thường, ô **Hotkey** dùng chuột sẽ bấm ngay tại con trỏ. B�
 
 Nhấn `Esc` để hủy khi đang chọn hoặc xem trước. Xong thì bấm **Lưu**.
 
-Không tìm thấy nút thì ứng dụng báo cho bạn và không bấm. Nếu ứng dụng cần bấm đổi màu giao diện, cỡ chữ hoặc mức phóng, hãy khoanh lại nút.
+Không tìm thấy nút thì ứng dụng báo cho bạn và không bấm. Tay bạn lỡ chạm chuột đúng lúc đó thì cú bấm vẫn vào đúng chỗ. Nếu ứng dụng cần bấm đổi màu giao diện, cỡ chữ hoặc mức phóng, hãy khoanh lại nút.
 
 Trong **Multi Action**, nếu cú bấm mở một cửa sổ khác, hãy thêm bước **Delay** trước **Text**. Thiếu bước này, chữ có thể vào nhầm cửa sổ.
+
+### Chạy nhiều việc với Multi Action
+
+Chọn ô **Multi Action** rồi bấm nút **Nội dung** ở khung **(6)** để thêm các bước. Ứng dụng chạy lần lượt từ trên xuống. Phần này cũng đúng với **Multi Action Switch**.
+
+Khi chạy, một khung nhỏ ở góc phải dưới màn hình cho biết đang tới bước nào, ví dụ `Hotkey 3/4`. Nó che mất chỗ bạn cần bấm thì cứ đưa chuột tới, khung sẽ dời sang góc trái. Muốn tắt khung này, bỏ dấu **Hiển thị action** dưới danh sách bước rồi bấm **Lưu**.
+
+**Muốn dừng giữa chừng**, nhấn `Shift + Esc`. Đổi phím này ở [Đặt phím tắt](#đặt-phím-tắt).
+
+**Bước nào không làm được thì bị bỏ qua**, ví dụ không tìm thấy nút cần bấm. Khung nhỏ hiện `bỏ qua`, rồi ứng dụng chạy tiếp bước sau. Nếu bước bị bỏ qua là mở ứng dụng, trang web, bấm phím, bấm chuột hoặc gõ chữ, các bước gửi phím và gõ chữ sau đó cũng bị bỏ qua để chữ không vào nhầm cửa sổ. Chúng chạy lại sau lần mở hoặc lần bấm chuột vào nút, vùng đã chọn kế tiếp làm được.
+
+> **Cẩn thận với Close có Force Quit.** Bước này vẫn chạy khi bước lưu ngay trước nó bị bỏ qua. Nội dung chưa lưu sẽ mất.
+
+Cần đóng một ứng dụng rồi gõ chữ vào ứng dụng vừa mở thì đặt **Close** trước **Open**.
 
 ## Đặt phím tắt
 
 Nhấp phải vào panel, popup hoặc biểu tượng ở khay, chọn **Hotkeys**. Bên trái là phím cho panel, bên phải là phím cho popup.
 
-![Cửa sổ Setting hotkey với năm vị trí được đánh số](docs/images/8-hotkeys.png)
+![Cửa sổ Setting hotkey với sáu vị trí được đánh số](docs/images/8-hotkeys.png)
 
 1. Dấu **+** tạo đúng panel mang số đó.
 2. Đặt phím mở popup: bấm vào ô, chọn `Ctrl`, `Shift` hoặc `Alt`, rồi nhấn một phím, ví dụ `Ctrl + Shift + Space`.
 3. Chọn nút chuột mở popup. Chọn **Không dùng** nếu bạn muốn giữ chuột giữa cho việc khác, hoặc [dùng combo chuột](#mở-popup-bằng-combo-chuột).
 4. Bấm hình con mắt để xem thử. Khi xem thử, các ô không chạy.
-5. Bấm **Save popups** để lưu phần bên phải. Phần bên trái có nút **Save panels** riêng.
+5. Phím dừng **Multi Action** đang chạy, có sẵn là `Shift + Esc`. Ứng dụng chỉ giữ phím này trong lúc có chức năng đang chạy.
+6. Bấm **Save popups** để lưu phần bên phải. Phần bên trái có nút **Save panels** riêng.
 
 Phím ở dòng **Ẩn/hiện Toàn bộ panel** giúp dọn màn hình bằng một lần bấm. Bấm lại thì các panel hiện ra.
 
