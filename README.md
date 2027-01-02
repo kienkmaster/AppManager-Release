@@ -148,10 +148,14 @@ Các phần còn lại trong cửa sổ:
 
 | Số | Dùng để |
 | --- | --- |
-| 1 | Chọn vòng cần sửa. Nút **Đặt mặc định** chọn vòng sẽ hiện khi mở popup |
-| 2 | Thêm, đổi tên, nhân bản, xóa vòng và tải lại. Có tối đa 12 vòng |
+| 1 | Thêm, đổi tên, nhân bản, xóa vòng và tải lại. Ngôi sao **Đặt mặc định** chọn vòng sẽ hiện khi mở popup. Có tối đa 12 vòng |
+| 2 | Các vòng của bạn, mỗi vòng một tab. Bấm tab để sửa vòng đó, kéo tab để đổi thứ tự. Tab có ngôi sao là vòng mặc định |
 | 5 | Đổi hình của ô |
 | 7 | Chọn hiệu ứng khi popup hiện ra, và màu sáng hoặc tối cho cả ứng dụng. Hai mục này được lưu ngay |
+
+Cuộn chuột trên vòng **(4)** cũng chuyển sang vòng khác. Nếu còn thay đổi chưa lưu, ứng dụng hỏi trước. Chọn **Vẫn chuyển** thì thay đổi của vòng đang xem bị bỏ.
+
+Muốn xem file của ô **Open** nằm ở đâu, bấm nút hình thư mục cạnh ô đường dẫn ở khung **(6)**. File Explorer mở ra và chọn sẵn file đó.
 
 ### Mở ứng dụng bằng quyền admin
 
