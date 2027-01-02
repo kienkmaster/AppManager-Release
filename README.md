@@ -140,7 +140,7 @@ Chọn **Cấu hình popup chức năng** (số 2 trong ảnh). Cửa sổ này 
 2. Điền thông tin ở khung **(6)**. Với **Open**, bấm **Chọn tệp...** hoặc **Chọn thư mục...**. **Title** là tên hiện cạnh ô.
 3. Bấm **Lưu** **(8)**. Chưa bấm **Lưu** thì thay đổi chưa có tác dụng.
 
-Có cách nhanh hơn cho **Open**: kéo thẳng một file hoặc thư mục từ File Explorer, hay một ứng dụng từ menu Start, thả vào ô rồi bấm **Lưu**.
+Có cách nhanh hơn cho **Open**: kéo thẳng một file hoặc thư mục từ File Explorer, hay một ứng dụng từ menu Start, thả vào ô rồi bấm **Lưu**. Bạn cũng có thể [copy rồi dán vào ô](#dán-file-hoặc-địa-chỉ-web-vào-ô).
 
 Muốn đổi chỗ, kéo chức năng từ ô này sang ô khác. Nếu ô kia đã có chức năng, hai ô đổi chỗ cho nhau. Giữ `Ctrl` lúc thả để sao chép, khi đó ứng dụng hỏi trước nếu phải thay chức năng cũ. Bấm **Lưu** để giữ thay đổi, hoặc **Hủy** để bỏ.
 
@@ -156,6 +156,17 @@ Các phần còn lại trong cửa sổ:
 Cuộn chuột trên vòng **(4)** cũng chuyển sang vòng khác. Nếu còn thay đổi chưa lưu, ứng dụng hỏi trước. Chọn **Vẫn chuyển** thì thay đổi của vòng đang xem bị bỏ.
 
 Muốn xem file của ô **Open** nằm ở đâu, bấm nút hình thư mục cạnh ô đường dẫn ở khung **(6)**. File Explorer mở ra và chọn sẵn file đó.
+
+### Dán file hoặc địa chỉ web vào ô
+
+Cách này tạo ô **Open** hoặc **Website** mà không cần kéo chức năng vào trước.
+
+1. Copy một file, shortcut hoặc thư mục trong File Explorer, hoặc copy một địa chỉ web. Đường dẫn đầy đủ ở dạng chữ cũng được.
+2. Nhấp phải vào ô trên vòng **(4)** rồi chọn **Dán từ clipboard**. Hoặc bấm vào ô rồi nhấn `Ctrl + V`.
+3. Xem ô sẽ đổi thế nào, rồi bấm **Dán**. Nếu ô đã có chức năng, nút này tên là **Ghi đè** và chức năng cũ bị thay.
+4. Bấm **Lưu**.
+
+Bạn copy nhiều file hoặc nhiều dòng thì ứng dụng cho chọn một mục. Địa chỉ web phải bắt đầu bằng `http://`, `https://` hoặc `www.`. Cách dán này chỉ có trong cửa sổ cấu hình, chưa dùng được trên popup đang hiện và trong danh sách của **Folder**, **Multi Action**, **Multi Action Switch**.
 
 ### Mở ứng dụng bằng quyền admin
 
@@ -265,7 +276,7 @@ Nhấp phải vào panel, chọn **Hướng dẫn sử dụng**.
 - Icon, cài đặt và ảnh bạn thêm nằm trên máy, trong thư mục chứa `AppManager.exe`. Muốn sao lưu, thoát ứng dụng rồi chép cả thư mục.
 - AppManager chỉ chụp màn hình khi bạn chọn nút hoặc vùng cho ô **Hotkey**, xem trước, hoặc chạy ô có chọn nút. Ứng dụng chỉ lưu phần bạn khoanh làm nút cần tìm, trên máy của bạn.
 - AppManager không gửi dữ liệu của bạn cho tác giả.
-- Ứng dụng chỉ tự kết nối Internet để lấy icon cho ô **Website**. Khi đó nó mở trang chủ của địa chỉ bạn nhập, ví dụ `https://example.com/`.
+- Ứng dụng chỉ tự kết nối Internet để lấy icon cho ô **Website**. Khi đó nó mở trang chủ của địa chỉ bạn nhập hoặc dán, ví dụ `https://example.com/`.
 - Khi chạy, .NET giải nén các file cần thiết vào `%TEMP%\.net\AppManager`.
 
 Để gỡ bỏ, tắt **Khởi động cùng windows** trong **Setting** nếu bạn đã bật, thoát ứng dụng rồi xóa thư mục.
